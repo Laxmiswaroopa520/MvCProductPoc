@@ -1,0 +1,563 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\views\\product\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\views\\product\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\controllers\\productapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\controllers\\productapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\extensions\\requestloggingmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\extensions\\requestloggingmiddlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\productinfoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F42B24A1-7089-4DD9-A730-F2B08A6F4C86}|ProductInfoApi\\ProductInfoApi.csproj|solutionrelative:productinfoapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\middlewares\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\middlewares\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\middlewares\\middlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\middlewares\\middlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\student\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\student\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|c:\\users\\laxmi bandaru\\source\\repos\\introexamplemvc\\introexamplemvc\\introexamplemvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1AF7B951-4D7E-4F89-99B4-027B51689D31}|IntroExampleMVC\\IntroExampleMVC.csproj|solutionrelative:introexamplemvc\\introexamplemvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 358,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "ProductInfoApi\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T13:08:04.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ProductInfoApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:32:51.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "ProductInfoApi\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T13:12:39.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Product\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Views\\Product\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Product\\Privacy.cshtml",
+              "RelativeToolTip": "ProductInfoApi\\Views\\Product\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T13:11:36.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ProductInfoApi\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-21T12:59:42.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T12:01:07.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Program.cs",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Program.cs",
+              "RelativeToolTip": "ProductInfoApi\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvyoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:34:09.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RequestLoggingMiddlewareExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Extensions\\RequestLoggingMiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Extensions\\RequestLoggingMiddlewareExtensions.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Extensions\\RequestLoggingMiddlewareExtensions.cs",
+              "RelativeToolTip": "ProductInfoApi\\Extensions\\RequestLoggingMiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:27:44.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Controllers\\ProductApiController.cs",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Controllers\\ProductApiController.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Controllers\\ProductApiController.cs",
+              "RelativeToolTip": "ProductInfoApi\\Controllers\\ProductApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:43:43.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RequestLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "ProductInfoApi\\Middleware\\RequestLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeToolTip": "ProductInfoApi\\Middleware\\RequestLoggingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:26:53.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ProductInfoApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\ProductInfoApi\\appsettings.json",
+              "RelativeToolTip": "ProductInfoApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T12:30:01.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MiddlewareExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Middlewares\\MiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Middlewares\\MiddlewareExtensions.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Middlewares\\MiddlewareExtensions.cs",
+              "RelativeToolTip": "IntroExampleMVC\\Middlewares\\MiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T06:12:52.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "IntroExampleMVC\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:47:42.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Info.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Student\\Info.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\Student\\Info.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Student\\Info.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\Student\\Info.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T12:53:28.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T11:54:15.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "IntroExampleMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:14:22.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RequestLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Middlewares\\RequestLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Middlewares\\RequestLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Middlewares\\RequestLoggingMiddleware.cs",
+              "RelativeToolTip": "IntroExampleMVC\\Middlewares\\RequestLoggingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T05:40:15.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Program.cs",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Program.cs",
+              "RelativeToolTip": "IntroExampleMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:14:02.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-20T05:44:26.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "IntroExampleMVC\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T05:47:50.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T05:44:29.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAALgFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-19T09:16:09.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\appsettings.json",
+              "RelativeToolTip": "IntroExampleMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T12:09:32.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "additional-methods.js",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeToolTip": "IntroExampleMVC\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-20T05:44:48.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\appsettings.Development.json",
+              "RelativeToolTip": "IntroExampleMVC\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T12:08:13.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T09:13:58.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T09:13:50.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "IntroExampleMVC\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-19T09:16:12.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "IntroExampleMVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T09:14:31.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T09:13:41.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "IntroExampleMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T09:13:20.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IntroExampleMVC.csproj",
+              "DocumentMoniker": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\IntroExampleMVC.csproj",
+              "RelativeDocumentMoniker": "IntroExampleMVC\\IntroExampleMVC.csproj",
+              "ToolTip": "C:\\Users\\Laxmi Bandaru\\source\\repos\\IntroExampleMVC\\IntroExampleMVC\\IntroExampleMVC.csproj",
+              "RelativeToolTip": "IntroExampleMVC\\IntroExampleMVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-19T08:47:07.617Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 42,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

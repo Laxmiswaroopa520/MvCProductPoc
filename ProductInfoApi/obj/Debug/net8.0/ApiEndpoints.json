@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "ProductInfoApi.Controllers.ProductApiController",
+    "Method": "GetById",
+    "RelativePath": "api/ProductApi/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProductInfoApi.Controllers.ProductApiController",
+    "Method": "GetInfo",
+    "RelativePath": "api/ProductApi/info",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
