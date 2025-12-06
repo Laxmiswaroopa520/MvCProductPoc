@@ -1,0 +1,13 @@
+.form-card {
+    max-width: 420px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+body {
+    background: #f2f6ff;
+}
+
+label {
+    font-weight: 500;
+}

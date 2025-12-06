@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/ProductInfoApi.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/product.css" />   <!-- link for privacy.cshtml page and the css file is placed inside wwwroot-->
+
 </head>
 <body>
     <header>
@@ -24,6 +26,24 @@
                         <a class="nav-link text-dark" asp-controller="Product" asp-action="Details" asp-route-id="1">Product Details</a>
 
                     </ul>
+                    <ul class="navbar-nav">                                 <!-- Adding authentication and authorization details here inside navbar-->
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-controller="Auth" asp-action="Logout">
+                                    Logout (@User.Identity.Name)
+                                </a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-controller="Auth" asp-action="Login">Login</a>
+                            </li>
+                        }
+                    </ul>
+
+
                 </div>
             </div>
         </nav>

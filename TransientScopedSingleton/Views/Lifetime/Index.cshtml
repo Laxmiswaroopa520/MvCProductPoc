@@ -1,0 +1,16 @@
+﻿<h2>Service Lifetime Demo</h2>
+
+<h3>Transient</h3>
+<p>@ViewBag.Transient1</p>	     @*Recieves IDs from the controller*@	
+<p>@ViewBag.Transient2</p>			
+<p><strong>These must be DIFFERENT</strong> (because Transient creates a new instance every time)</p>
+
+<h3>Scoped</h3>
+<p>@ViewBag.Scoped1</p>
+<p>@ViewBag.Scoped2</p>
+<p><strong>These must be SAME</strong> (because Scoped creates ONE instance per request)</p>
+
+<h3>Singleton</h3>
+<p>@ViewBag.Singleton1</p>
+<p>@ViewBag.Singleton2</p>
+<p><strong>These never change</strong> (same across whole application)</p>

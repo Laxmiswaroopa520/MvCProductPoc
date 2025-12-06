@@ -4,7 +4,7 @@ namespace IntroExampleMVC.Controllers
 {
     public class StudentController : Controller
     {
-        public IActionResult Index()
+        public IActionResult Info()
         {
             ViewData["Message"] = "Student Details Page";
             return View();

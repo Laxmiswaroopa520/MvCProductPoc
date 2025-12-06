@@ -1,0 +1,110 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model LoginFormMvcBindingDemo.Models.LoginFormModel
+
+<link rel="stylesheet" href="/css/site.css" />
+
+<div class="login-container">
+    <h2>Login</h2>
+
+    <form method="post" action="/Account/Login">
+        <label>Username</label>
+        <input type="text" name="Username" value="@Model.Username" />
+
+        <label>Password</label>
+        <input type="password" name="Password" />
+
+        <button type="submit">Login</button>            @*when user enters submit browser sends a POST request to Account/Login*@
+    </form>
+
+    <hr />
+
+    <h3>API Login (Fetch)</h3>
+    <button onclick="callApi()">Login via JSON API</button>
+
+    <pre id="apiResult"></pre>
+</div>
+
+
+
+<script>
+    //it has 2 functions::Disable button until inputs present and call hte API using fetch() with JSON data.
+
+    // Function to enable/disable the API button
+    function toggleApiButton() {
+        const username = document.querySelector("input[name='Username']").value;            //reads the value the user typed into the Username field.
+        const password = document.querySelector("input[name='Password']").value;
+
+        const btn = document.querySelector("button[onclick='callApi()']");          //selects the API login button (the one that calls callAPI())
+        btn.disabled = !username || !password;   // disabled when either field is empty
+    }
+
+
+    //toggleapibutton button automatically called by the browser because (Event listeners = Automatic calls)is called by the browser itself because you registered it as an event handler.
+    // Attach input listeners so this runs whenever user types  :a enter delete toggle disable
+    document.querySelector("input[name='Username']").addEventListener("input", toggleApiButton);
+    document.querySelector("input[name='Password']").addEventListener("input", toggleApiButton);
+
+    // Run once on 1st page load   :at hte moment the page opens username and pass becomes empty so api login button must start disabled
+    toggleApiButton();
+
+
+    // Your existing API call function
+    async function callApi() {
+
+        const username = document.querySelector("input[name='Username']").value;
+        const password = document.querySelector("input[name='Password']").value;
+
+        const data = {                              //data is a plain Json object containing the credential
+            username: username,
+            password: password
+        };
+            /*Sends an HTTP Post to /api/login. the request body is JSON.{USERNAME:Password}   and
+              the "Content-type" header tells the server to treat the body as JSON.
+              await res.text() reads the response body as plain text and displays it in the <pre>.*/
+
+        let res = await fetch("/api/login", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(data)          //data object is nothing but username and password
+        });
+
+        document.getElementById("apiResult").innerText = await res.text();          //returns raw text
+    }   
+</script>
+
+
+
+
+
+
+<script>
+/*
+        async function callApi() {
+
+            const username = document.querySelector("input[name='Username']").value;            
+            const password = document.querySelector("input[name='Password']").value;
+
+
+
+            const data = {                      @*data is a plain Json object containing the credentials*@
+                username: username,
+                password: password
+            };
+
+    @* Sends an HTTP Post to /api/login. the request body is JSON.{USERNAME:Password}   and 
+the "Content-type" header tells the server to treat the body as JSON.   
+await res.text() reads the response body as plain text and displays it in the <pre>.*@
+            let res = await fetch("/api/login", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(data)   @*data object is nothing but username and password*@
+            });
+
+            document.getElementById("apiResult").innerText = await res.text();    @*returns raw text*@
+        }*/
+</script>

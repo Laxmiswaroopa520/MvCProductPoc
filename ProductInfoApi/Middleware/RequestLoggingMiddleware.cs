@@ -1,6 +1,6 @@
 ﻿namespace ProductInfoApi.Middleware
 {
-    
+    //is used to log every incoming request and outgoing response.
     public class RequestLoggingMiddleware
     {
         private readonly RequestDelegate _next;

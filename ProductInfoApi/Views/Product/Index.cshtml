@@ -1,13 +1,81 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
+﻿
+
+@*          Before connecting to the database code
+ Internal Css..   For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
 @{
     ViewData["Title"] = "Product Home";
 }
 
-<h1>Product List</h1>
+<style>
+    .product-title {
+        font-size: 30px;
+        color: dodgerblue;
+        margin-bottom: 10px;
+    }
 
-<p>Welcome to the product homepage!</p>
+    .product-box {
+        border: 2px solid #ddd;
+        padding: 20px;
+        border-radius: 10px;
+        width: 350px;
+        background: #ddd; 
+       @* light, muted gray with a soft, ashy quality. 
+    }
 
-<a href="/Product/Details/1">View Sample Product</a>
+    .btn-view {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 15px;
+        background-color: dodgerblue;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: 0.3s;
+    }
 
+    .btn-view:hover {
+        background-color: lightskyblue;
+    }
+</style>
+
+<h1 class="product-title">Product List</h1>
+
+<div class="product-box">
+    <p>Welcome to the product homepage!</p>
+
+    <a class="btn-view" href="/Product/Details/1">
+        View Sample Product
+    </a>
+</div>
+*@
+@*This vidw expects a list of IEnumerbale of product objects*@
+
+@model IEnumerable<ProductInfoApi.Models.Product>
+
+<h2>Product List</h2>
+
+<a class="btn btn-primary mb-3" asp-action="Create">Add Product</a>   @*Here inside we called create method means it accepts the input from create.cshtml Code*@
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)           //for each product in the list : It display its name,price and stock   
+        {
+            <tr>
+                <td>@p.Name</td>
+                <td>@p.Price</td>
+                <td>@p.Stock</td>
+                <td>
+                    <a class="btn btn-info btn-sm" asp-action="Details" asp-route-id="@p.Id">Details</a>    @*Calls details.cshtml page.. displays details button beside the table..*@ 
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

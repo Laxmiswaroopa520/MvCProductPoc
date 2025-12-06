@@ -1,0 +1,159 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+@model UserPortalValdiationsDBContext.Models.Address
+@{
+    ViewBag.Title = "Add Address";
+}
+
+<h2>Add Address</h2>
+
+<form asp-action="AddAddress" method="post">
+    <input asp-for="UserId" type="hidden" />
+    <div class="mb-3">
+        <label asp-for="Line1" class="form-label"></label>
+        <input asp-for="Line1" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="City" class="form-label"></label>
+        <input asp-for="City" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="State" class="form-label"></label>
+        <input asp-for="State" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Pin" class="form-label"></label>
+        <input asp-for="Pin" class="form-control" />
+    </div>
+
+    <button class="btn btn-primary">Add</button>
+</form>
+*@
+@model UserPortalValdiationsDBContext.Models.Address
+@{
+    ViewBag.Title = "Add Address";
+}
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body {
+        font-family: "Segoe UI", sans-serif;
+        background: #eef2f7;
+        padding: 30px;
+        margin: 0;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    /* Card container */
+    .address-card {
+        max-width: 600px;
+        margin: 0 auto;
+        background: white;
+        padding: 30px 35px;
+        border-radius: 16px;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    /* Input wrapper */
+    .input-box {
+        position: relative;
+        margin-bottom: 22px;
+    }
+
+    label {
+        font-weight: 600;
+        margin-bottom: 6px;
+        display: block;
+        color: #444;
+    }
+
+    .input-box i {
+        position: absolute;
+        left: 12px;
+        top: 38px;
+        color: #777;
+        font-size: 16px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="tel"] {
+        width: 100%;
+        padding: 12px 14px 12px 38px; /* space for icon */
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        font-size: 15px;
+        background: #fafafa;
+        transition: 0.25s;
+    }
+
+    input:focus {
+        outline: none;
+        border-color: #4a8be1;
+        background: white;
+        box-shadow: 0 0 6px rgba(74,139,225,0.3);
+    }
+
+    /* Button */
+    .btn-add {
+        width: 100%;
+        background: #4a8be1;
+        border: none;
+        padding: 12px;
+        color: white;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        letter-spacing: 0.5px;
+        transition: 0.3s;
+    }
+
+        .btn-add:hover {
+            background: #2f6dc7;
+        }
+</style>
+
+<h2>Add Address</h2>
+
+<div class="address-card">
+    <form asp-action="AddAddress" method="post">
+        <input asp-for="UserId" type="hidden" />
+
+        <!-- LINE 1 -->
+        <div class="input-box">
+            <label asp-for="Line1"></label>
+            <i class="fa-solid fa-location-dot"></i>
+            <input asp-for="Line1" type="text" />
+        </div>
+
+        <!-- CITY -->
+        <div class="input-box">
+            <label asp-for="City"></label>
+            <i class="fa-solid fa-city"></i>
+            <input asp-for="City" type="text" />
+        </div>
+
+        <!-- STATE -->
+        <div class="input-box">
+            <label asp-for="State"></label>
+            <i class="fa-solid fa-map"></i>
+            <input asp-for="State" type="text" />
+        </div>
+
+        <!-- PIN -->
+        <div class="input-box">
+            <label asp-for="Pin"></label>
+            <i class="fa-solid fa-hashtag"></i>
+            <input asp-for="Pin" type="text" />
+        </div>
+
+        <button class="btn-add"><i class="fa-solid fa-plus"></i> Add Address</button>
+    </form>
+</div>

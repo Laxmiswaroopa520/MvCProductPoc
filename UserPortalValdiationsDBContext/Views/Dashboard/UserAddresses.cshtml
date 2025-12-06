@@ -1,0 +1,44 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model IEnumerable<UserPortalValdiationsDBContext.Models.Address>
+
+<h3>User Addresses</h3>
+
+@if (TempData["msg"] != null)
+{
+    <div class="alert alert-success">@TempData["msg"]</div>
+}
+
+<a class="btn btn-success mb-3" asp-action="AddAddress" asp-route-userId="@ViewBag.UserId">
+    ➕ Add New Address
+</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Line1</th>
+            <th>City</th>
+            <th>State</th>
+            <th>Pin</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var a in Model)
+        {
+            <tr>
+                <td>@a.Line1</td>
+                <td>@a.City</td>
+                <td>@a.State</td>
+                <td>@a.Pin</td>
+                <td>
+                    <a class="btn btn-sm btn-primary" asp-action="EditAddress" asp-route-id="@a.Id">Edit</a>
+                    <a class="btn btn-sm btn-danger" asp-action="DeleteAddress" asp-route-id="@a.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a class="btn btn-secondary mt-3" asp-action="Index">⬅ Back to Users</a>

@@ -1,0 +1,35 @@
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\appsettings.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\Razor Pages.staticwebassets.runtime.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\Razor Pages.staticwebassets.endpoints.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\Razor Pages.exe
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\Razor Pages.deps.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\Razor Pages.runtimeconfig.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\Razor Pages.dll
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\bin\Debug\net8.0\Razor Pages.pdb
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.AssemblyInfoInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.AssemblyInfo.cs
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.csproj.CoreCompileInputs.cache
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.RazorAssemblyInfo.cache
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.RazorAssemblyInfo.cs
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.sourcelink.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\scopedcss\bundle\Razor Pages.styles.css
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\scopedcss\projectbundle\Razor Pages.bundle.scp.css
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.dll
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\refint\Razor Pages.dll
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.pdb
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\Razor Pages.genruntimeconfig.cache
+C:\Users\Laxmi Bandaru\source\repos\IntroExampleMVC\Razor Pages\obj\Debug\net8.0\ref\Razor Pages.dll

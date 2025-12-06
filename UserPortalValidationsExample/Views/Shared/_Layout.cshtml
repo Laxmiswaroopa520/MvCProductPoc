@@ -1,0 +1,43 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - User Portal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body class="bg-light">
+
+    ```
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4">
+        <a class="navbar-brand fw-bold text-warning" href="/">User Portal</a>
+
+        <div class="ms-auto">
+            <a class="btn btn-outline-light btn-sm" href="/Home/Signup">Signup</a>
+            <a class="btn btn-outline-info btn-sm" href="/Home/Login">Login</a>
+            <a class="btn btn-outline-info btn-sm" href="Home/Contact">ContactUs</a>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        @RenderBody()
+    </div>
+
+    <script src="~/lib/jquery/jquery.js"></script>
+    <script src="~/lib/jquery-validation/jquery.validate.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"></script>
+    <script src="~/js/NoAdminValidator.js"></script>
+    <script src="~/js/MinWordsValidator.js"></script>
+    <script src="~/js/site.js"></script>
+
+   @RenderSection("Scripts", required: false) 
+    ```
+
+</body>
+</html>

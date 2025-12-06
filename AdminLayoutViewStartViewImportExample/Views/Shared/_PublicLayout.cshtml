@@ -1,0 +1,25 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Public Site - @ViewData["Title"]</title>
+</head>
+<body style="background:#f7f7f7;">
+
+    <header style="padding:20px; background:#2196f3; color:white;">
+        <h1>PUBLIC WEBSITE</h1>
+        <nav>
+            <a href="/Home/Index" style="color:white; margin-right:15px;">Home</a>
+            <a href="/Home/About" style="color:white; margin-right:15px;">About</a>
+            <a href="/Admin/Dashboard" style="color:white;">Admin Login</a>
+        </nav>
+    </header>
+
+    <div style="padding:20px;">
+        @RenderBody()
+    </div>
+
+    <footer style="padding:10px; background:#ddd;">
+        Public Footer
+    </footer>
+</body>
+</html>

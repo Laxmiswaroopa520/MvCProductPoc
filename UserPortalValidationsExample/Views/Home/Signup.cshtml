@@ -1,0 +1,43 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@model UserPortalValidationsExample.Models.SignupModel
+@{
+    ViewData["Title"] = "Signup";
+}
+
+<div class="card shadow p-4 mx-auto form-card">
+    <h3 class="text-center text-success mb-3">Signup</h3>
+    <form method="post" asp-action="Signup" asp-controller="Home">
+
+        <div class="mb-3">
+            <label>Username</label>
+            <input asp-for="Username" class="form-control" />
+            <span asp-validation-for="Username" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label>Email</label>
+            <input asp-for="Email" class="form-control" />
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label>Password</label>
+            <input asp-for="Password" type="password" class="form-control" />
+            <span asp-validation-for="Password" class="text-danger"></span>
+        </div>
+
+        <button class="btn btn-success w-100">Create Account</button>
+    </form>
+    ```
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="~/js/NoAdminValidator.js"></script>                    @*mandatory to add this validatory other wise it won't work*@
+}
+
+}
+

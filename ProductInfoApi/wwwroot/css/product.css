@@ -1,0 +1,18 @@
+﻿.privacy-title {
+    color: dodgerblue;
+    font-size: 28px;
+}
+
+.privacy-text {
+    font-size: 16px;
+    color: #444;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background: dodgerblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
